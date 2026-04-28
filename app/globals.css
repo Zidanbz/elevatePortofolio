@@ -1,0 +1,57 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+  background: #e2e1d4;
+}
+
+::selection {
+  background: rgba(79, 77, 54, 0.18);
+}
+
+@layer components {
+  .section-shell {
+    @apply mx-auto w-full max-w-[1280px] px-4 sm:px-8 lg:px-14;
+  }
+
+  .frost-pill {
+    background: linear-gradient(
+      180deg,
+      rgba(75, 73, 51, 0.92) 0%,
+      rgba(126, 121, 90, 0.44) 46%,
+      rgba(226, 225, 212, 0.2) 100%
+    );
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 24s linear infinite;
+}
+
+.animate-marquee-reverse {
+  animation: marquee 28s linear infinite reverse;
+}
